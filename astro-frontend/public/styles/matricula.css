@@ -1,0 +1,841 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #004080;
+  color: white;
+}
+
+
+.logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.logo p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.campus h2 {
+  margin: 0;
+}
+
+.logout {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.main {
+  display: flex;
+  min-height: calc(100vh - 100px);
+}
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 1rem 0.7rem;
+}
+
+
+.sidebar li {
+  padding: 1rem 0.7rem;
+  cursor: pointer;
+  color: #004080;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.sidebar li:hover {
+  transform: scale(1.05);
+  color: #00264d;
+}
+
+.student-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.student-photo-wrapper {
+  flex-shrink: 0;
+}
+
+.student-photo {
+  width: 140px;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.dashboard {
+  flex: 1;
+  padding: 2rem;
+  background-color: #fff;
+}
+
+.top-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.top-buttons button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background-color: #004080;  
+  color: white;             
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  min-width: 140px;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.top-buttons button:hover {
+  background-color: #003366;  
+}
+
+.top-buttons button.active {
+  background-color: #003366;  
+}
+
+.top-buttons .active {
+  background-color: #004080;
+  color: white;
+}
+
+.info p {
+  margin: 0.5rem 0;
+}
+
+.alert {
+  margin-top: 1rem;
+  background-color: #ffe6e6;
+  border: 1px solid #ff0000;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.tables {
+  margin-top: 2rem;
+}
+
+.tables h3 {
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fafafa;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+th {
+  background-color: #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+.student-bar {
+  background-color: #004080;
+  color: white;
+  padding: 0.1rem 1rem;
+  text-align: left;
+  font-weight: bold;
+  font-size: 1.5rem;
+
+}
+.logout {
+  background-color: #0257ad;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 0.5rem 3rem;
+}
+
+.campus {
+    padding: 1rem;
+}
+#vista-notas {
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 20rem 40rem;
+  text-align: center;
+}
+
+.cost-info {
+  background-color: #fff;
+  padding: 2rem;
+  margin: 2rem 0;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.cost-info h3 {
+  font-size: 1.5rem;
+  color: #004080;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.cost-table th,
+.cost-table td {
+  border: 1px solid #ccc;
+  padding: 0.6rem;
+  text-align: center;
+}
+
+.cost-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.rate-note {
+  font-size: 0.95rem;
+  color: #003366;
+  margin-top: 1rem;
+}
+
+.cost-note {
+  font-size: 0.9rem;
+  color: purple;
+  font-weight: 500;
+}
+.admin-data-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.admin-table,
+.admin-side-table {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background-color: white;
+  width: 100%;
+  max-width: 100%;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 900px) {
+  .admin-table {
+    width: 72%;
+  }
+  .admin-side-table {
+    width: 26%;
+  }
+}
+
+.admin-table th,
+.admin-table td,
+.admin-side-table th,
+.admin-side-table td {
+  border: 1px solid #ccc;
+  padding: 0.3rem 0.4rem; 
+  text-align: center;
+}
+
+.admin-table th,
+.admin-side-table th {
+  background-color: #002e5f;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+.vencido td:first-child,
+.vencido td:last-child {
+  color: red;
+  font-weight: bold;
+}
+
+.estado-rojo {
+  color: red;
+  font-weight: bold;
+}
+
+.total-row td {
+  background-color: #e0e0e0;
+  font-weight: bold;
+}
+
+.total-row.rojo td:last-child {
+  color: red;
+}
+
+.horario-info {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #002244;
+}
+/* Estilos existentes... */
+
+/* Nuevos estilos para las vistas adicionales */
+
+/* Estilos para la vista de notas */
+.notas-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.notas-table th, .notas-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.notas-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.notas-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Estilos para la vista de pago */
+.pago-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.pago-table th, .pago-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.pago-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.pago-table button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.pago-table button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.formulario-pago {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group-row .form-group {
+  flex: 1;
+}
+
+/* Estilos para la vista de horario */
+.horario-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.horario-table th, .horario-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.horario-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.horario-table td {
+  background-color: white;
+}
+
+/* Estilos para el carnet institucional */
+.carnet-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.carnet {
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.carnet-header {
+  background-color: #004080;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.carnet-header img {
+  height: 40px;
+}
+
+.carnet-body {
+  display: flex;
+  padding: 15px;
+}
+
+.carnet-photo {
+  width: 100px;
+  height: 120px;
+  border: 1px solid #ddd;
+  margin-right: 15px;
+}
+
+.carnet-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carnet-info {
+  flex: 1;
+}
+
+.carnet-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.carnet-qr {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.carnet-qr img {
+  width: 80px;
+  height: 80px;
+}
+
+.carnet-footer {
+  background-color: #f0f0f0;
+  padding: 5px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.btn-descargar {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #004080;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Estilos para actualizar datos */
+.requisitos {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+
+.requisitos ul {
+  margin: 5px 0 0 20px;
+  padding: 0;
+}
+
+.requisitos li {
+  font-size: 14px;
+}
+
+/* Estilos para las vistas alternas */
+[id^="vista-"] {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* Estilo específico para el resumen del alumno */
+#vista-resumen .student-info {
+  margin: 0 auto;
+  max-width: 800px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  border-radius: 5px;
+}
+
+/* Asegurar que el logo sea clickeable */
+.logo {
+  cursor: pointer;
+}
+
+/* Estilos para las vistas */
+[id^="vista-"] {
+  display: none;
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* Vista de resumen del alumno */
+#vista-resumen .student-info {
+  margin: 0 auto;
+  max-width: 800px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  border-radius: 5px;
+}
+
+/* Estilos para tablas de notas y pagos */
+.notas-table, .pago-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.notas-table th, .notas-table td,
+.pago-table th, .pago-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.notas-table th, .pago-table th {
+  background-color: #004080;
+  color: white;
+}
+
+/* Formulario de pago */
+.formulario-pago {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group-row .form-group {
+  flex: 1;
+}
+
+/* Horario */
+.horario-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.horario-table th, .horario-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.horario-table th {
+  background-color: #004080;
+  color: white;
+}
+
+/* Carnet institucional */
+.carnet {
+  position: relative;
+  width: 300px;
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  overflow: hidden;
+  color: #000;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.logo-container {
+  background-color: white;
+  padding: 5px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.carnet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.carnet-header img {
+  height: 40px;
+}
+
+.carnet-header h3 {
+  font-size: 18px;
+  margin: 0;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.carnet-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.carnet-photo {
+  width: 100px;
+  height: 120px;
+  border: 2px solid #fff;
+  background-color: white;
+  align-self: center; /* Centrar la foto */
+}
+
+.carnet-footer {
+  margin-top: 20px;
+  padding-top: 10px;
+  position: relative;
+}
+
+.firma-line {
+  border-top: 1px solid #000;
+  width: 80%;
+  margin: 0 auto 10px;
+}
+
+.carnet-photo img {
+  width: 96px;
+  height: 116px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.carnet-info {
+  flex-grow: 1;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-block;
+  width: auto;
+  max-width: 150px;
+  margin-top: 10px;
+}
+
+.carnet-nombre {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 5px 0;
+  line-height: 1.1;
+}
+
+.carnet-ci {
+  font-size: 14px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.carnet-tipo {
+  font-size: 14px;
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.carnet-footer {
+  margin-top: auto;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.firma-line {
+  border-top: 1px solid #000;
+  width: 80%;
+  margin: 10px auto;
+}
+
+.carnet-vencimiento {
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.carnet-firma {
+  font-size: 10px;
+  margin: 5px 0;
+}
+
+.carnet-qr {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.carnet-qr img {
+  width: 60px;
+  height: 60px;
+}
+
+.btn-descargar {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #004080;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+/* Actualizar datos */
+.requisitos {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+
+.requisitos ul {
+  margin: 5px 0 0 20px;
+  padding: 0;
+}
+
+.requisitos li {
+  font-size: 14px;
+}
+.pago-table .vencido td {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.pago-table .pagado td {
+  color: #388e3c;
+  font-weight: bold;
+}
+
+.pago-table button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.pago-table button:disabled {
+  background-color: #e0e0e0;
+  color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+.pago-table button:not(:disabled) {
+  background-color: #4caf50;
+  color: white;
+}
